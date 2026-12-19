@@ -1,6 +1,8 @@
-# ThirdSpace AI
+# VIBRA
 
-Production-ready monorepo for a personalized real-world experience recommender across mobile, web, and API surfaces.
+A prototype event discovery app with a mobile app, website and API. It ranks events for each person and gives a reason for every recommendation.
+
+I designed the product, data model and ranking rule, and built it with Claude Code. It has no automated tests yet.
 
 ## Stack
 
